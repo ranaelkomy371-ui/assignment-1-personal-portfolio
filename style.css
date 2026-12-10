@@ -1,0 +1,113 @@
+body{
+    background-color: rgb(195, 216, 235);
+}
+.over-view{
+    background-color: rgb(60, 60, 145);
+    color: aliceblue;
+    text-align: center;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 150px;
+}
+.button-style{
+    border-radius: 20px;
+    padding: 10px;
+    border: 0;
+}
+#about{
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 150px;
+    background-color: aliceblue;
+    align-items: center;
+    /*float: left;*/
+    
+}
+.highlight-color{
+    color: rgb(54, 54, 155);
+}
+.information{
+    
+}
+.cl{
+    clear: both;
+}
+.information img{
+    width: 100px;
+    border-radius: 50%;
+    float: left;
+
+}
+.information a{
+    background-color: rgb(46, 11, 199);
+    border-radius: 10px;
+    color: aliceblue;
+    padding: 9px;
+    margin: 20px;
+}
+.skilles{
+    background-color: rgb(226, 237, 247);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 150px;
+}
+.card-organize{
+    
+}
+.card{
+    background-color: rgb(224, 228, 255);
+    border-radius: 9px;
+    float:left;
+    padding: 5px;
+    margin: 5px;
+}
+.card h4{
+    color: rgb(99, 99, 201);
+}
+.experience{
+    background-color: aliceblue;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 150px;
+}
+.exp-organize{
+    background-color: rgb(224, 228, 255);
+    border-radius: 9px;
+    padding: 5px;
+    margin: 20px;
+    border-left: 5px solid rgb(60, 60, 145);
+}
+.float{
+    float: left;
+}
+.exp-organize img{
+    width: 110px;
+    border-radius: 50%;
+    margin-right: 15px;
+    height: 110px;
+}
+.exp-organize .text-org{
+    
+}
+.contact{
+    background-color: rgb(60, 60, 145);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 150px;
+    color: aliceblue;
+}
+.contact a{
+    background-color: rgb(124, 196, 255);
+    border-radius: 10px;
+    color: aliceblue;
+    padding: 9px;
+    margin: 20px;
+}
+header{
+    background-color: rgb(11, 11, 145);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px 150px;
+    color: aliceblue;
+    text-align: center;
+}
